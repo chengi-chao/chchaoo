@@ -26,10 +26,10 @@
 
 #### RC
 
+- [RCPlane-SU27](https://github.com/chchaoo/RCPlane-SU27) <a href="https://github.com/chchaoo/RCPlane-SU27"><img src="assets/metrics/RCPlane-SU27-classic.svg?v=b8c5dea7c2af" alt="Stars: 1; Forks: 1" align="absmiddle"></a> — Su-27 RC plane from one sheet of 5 mm foam board: DXF laser-cut plans, EDF and propeller versions, 15-minute build.
 - [Modified-FTVersaWing](https://github.com/chchaoo/Modified-FTVersaWing) <a href="https://github.com/chchaoo/Modified-FTVersaWing"><img src="assets/metrics/Modified-FTVersaWing-classic.svg?v=e10abc9b62ab" alt="Stars: 0; Forks: 1" align="absmiddle"></a> — Modified Flite Test Versa Wing: foam-board flying wing with a laser-cut wooden FPV bay, DXF plans.
-- [RCPlane-SU27](https://github.com/chchaoo/RCPlane-SU27) <a href="https://github.com/chchaoo/RCPlane-SU27"><img src="assets/metrics/RCPlane-SU27-classic.svg?v=e10abc9b62ab" alt="Stars: 0; Forks: 1" align="absmiddle"></a> — Su-27 RC plane from one sheet of 5 mm foam board: DXF laser-cut plans, EDF and propeller versions, 15-minute build.
 
-<p><a href="https://github.com/chchaoo/Modified-FTVersaWing"><img src="https://raw.githubusercontent.com/chchaoo/Modified-FTVersaWing/main/docs/images/photo-1.jpg" width="220" alt="Modified-FTVersaWing"></a> <a href="https://github.com/chchaoo/RCPlane-SU27"><img src="https://raw.githubusercontent.com/chchaoo/RCPlane-SU27/main/docs/images/photo-2.jpg" width="220" alt="RCPlane-SU27"></a><br>
+<p><a href="https://github.com/chchaoo/RCPlane-SU27"><img src="https://raw.githubusercontent.com/chchaoo/RCPlane-SU27/main/docs/images/photo-2.jpg" width="220" alt="RCPlane-SU27"></a> <a href="https://github.com/chchaoo/Modified-FTVersaWing"><img src="https://raw.githubusercontent.com/chchaoo/Modified-FTVersaWing/main/docs/images/photo-1.jpg" width="220" alt="Modified-FTVersaWing"></a><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chchaoo/chchaoo/output/github-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/chchaoo/chchaoo/output/github-snake.svg" width="100%" alt="A snake eating the GitHub contribution graph">
